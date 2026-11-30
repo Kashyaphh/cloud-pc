@@ -6,8 +6,6 @@
   },
   “forwardPorts”: [6080],
   “hostRequirements”: {
-    “cpus”: 32,
-    “memory”: “128gb”,
-    “storage”: “128gb”
+    “cpus”: 4
   }
 }
